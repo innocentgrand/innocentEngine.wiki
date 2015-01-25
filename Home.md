@@ -1,1 +1,3 @@
-Welcome to the innocentEngine wiki!
+Welcome to the innocentEngine 
+
+innocentEngineは、PHP MVCを作る目的
